@@ -23,17 +23,17 @@ Copyhawk's team has developed clients for the following technologies:
 * [.NET](#net)
 * [Ruby](#ruby)
 
-# JS
+### JS
 
 Our JS SDK is the easiest most flexible implementation of a Copyhawk client. You can include this SDK on any static page and bring its content to life with the power of Copyhawk.
 The JS SDK is a pure client side SDK. Check out <a href="//github.com/copyhawk/Copyhawk-Sample-Application">github</a> for the code and details about how to install it. You can also see a sample web page using it <a href="//github.com/copyhawk/Copyhawk-Sample-Application">here.</a>
 
-# .NET
+### .NET
 
 Our .NET SDK is very simple to install. It is compatible with all .NET 4.5 or above applications.
 The .NET SDK is a server side SDK with helper tags to use on your ASP pages. Check out <a href="//github.com/copyhawk/Copyhawk-Sample-Application">github</a> for the code and details about how to install it. You can also see a sample web page using it <a href="//github.com/copyhawk/Copyhawk-Sample-Application">here.</a>
 
-# Ruby
+### Ruby
 
 Our Ruby SDK is a simple Copyhawk API client. You can include this SDK on any Ruby application.
 The Ruby SDK is a server side SDK that harnesses Copyhawk's API directly. Check out <a href="//github.com/copyhawk/Copyhawk-Sample-Application">github</a> for the code and details about how to install it.
