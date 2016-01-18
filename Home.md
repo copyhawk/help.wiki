@@ -19,9 +19,9 @@ Server Side SDKs allow you to easily integrate with any server side technology o
 ## Copyhawk Official Clients
 
 Copyhawk's team has developed clients for the following technologies:
-[JS](#js)
-[.NET](#net)
-[Ruby](#ruby)
+* [JS](#js)
+* [.NET](#net)
+* [Ruby](#ruby)
 
 # JS
 
